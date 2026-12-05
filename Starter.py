@@ -56,3 +56,5 @@ def main():
 
 
 main()
+
+hint_count = 0
