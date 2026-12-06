@@ -1,4 +1,5 @@
 def show_intro():
+    
     print("==============================")
     print("     MYSTERY ESCAPE GAME")
     print("==============================")
@@ -54,7 +55,7 @@ def main():
     show_intro()
     play_room()
 
-
+hint_count = 0
+print("play to game {play_game) - {hint_count} ")
 main()
 
-hint_count = 0
