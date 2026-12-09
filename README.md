@@ -12,7 +12,11 @@ An entertaining, number-based game coded in Python—an exciting experience!
 
 ## How to Run
 1. Ensure that Python is installed on your system.
-2. Python starter.py
+2. Open the project folder.
+3. Run the following command:
+```bash
+python main.py
+```
 
 ## Screenshots
 [![c:\Users\Nasle Farda\Desktop\New folder\Annotation 2026-12-09 191239.png](img/image.png)]()
