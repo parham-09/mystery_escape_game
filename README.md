@@ -12,10 +12,10 @@ An entertaining, number-based game coded in Python—an exciting experience!
 
 ## How to Run
 1. Ensure that Python is installed on your system.
-2. Open the project folder.
+2. Open the project folder
 3. Run the following command:
 ```bash
-python main.py
+python starter.py
 ```
 
 ## Screenshots
