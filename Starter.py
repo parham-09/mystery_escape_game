@@ -1,3 +1,32 @@
+def start_game():
+    score = 0
+    print("You are in a dark room You see a 'key' and a 'door'")
+    
+    while True:
+        system = input("What do you want to do? (type 'take key' or 'open door' or 'quit'): ").lower()
+
+        if system == "take key":
+            score += 50
+            print(f"Success you found the key your score is: {score}")
+        
+        elif system == "open door":
+            if score >= 50:
+                print("Congratulations You opened the door")
+                print(f"FINAL SCORE: {score}")
+                break
+            else:
+                print("The door is locked you need the key first")
+        
+        elif system == "quit":
+            print("Game Over.")
+            break
+        
+        else:
+            print("Invalid command try 'take key' or 'open door'.")
+
+if __name__ == "__main__":
+    start_game()
+
 def show_intro():
     print("==============================")
     print("     MYSTERY ESCAPE GAME")
